@@ -1,11 +1,9 @@
-package Bank;
-
+package Library_Management_System;
 
 public class Main {
 
 	public static void main(String[] args) {
-		ConsoleUI.ui() ;
+	ConsoleUI.UI(); 
 
-	}
-
+}
 }
