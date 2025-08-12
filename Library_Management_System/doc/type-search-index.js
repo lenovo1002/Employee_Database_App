@@ -1,1 +1,0 @@
-typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"Library_Management_System","l":"Book"},{"p":"Library_Management_System","l":"ConsoleUI"},{"p":"Library_Management_System","l":"Library"},{"p":"Library_Management_System","l":"Main"},{"p":"Library_Management_System","l":"User"}];updateSearchResults();
